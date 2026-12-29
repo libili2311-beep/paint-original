@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'com.cawasali.paint'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.cawasali.paint'
+        minSdk 23
+        targetSdk 28
+        versionCode 4
+        versionName '0.4'
+    }
+}
